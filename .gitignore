@@ -1,0 +1,16 @@
+# UPD / DuckDB
+*.upd
+*.duckdb
+*.db
+
+# Data
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+.venv/
+.env
+
+# OS
+.DS_Store

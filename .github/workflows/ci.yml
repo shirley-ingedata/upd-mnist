@@ -1,0 +1,12 @@
+name: UPD CI
+
+on: [push, pull_request]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+      - run: pip install duckdb
+      - run: python scripts/validate_upd.py
