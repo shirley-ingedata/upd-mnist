@@ -1,3 +1,5 @@
+-- UPD v1 minimal schema
+
 CREATE TABLE metadata (
    key VARCHAR PRIMARY KEY,
    value VARCHAR
